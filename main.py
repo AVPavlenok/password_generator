@@ -77,5 +77,6 @@ def main():
 
     logger.info(f'Сгенерирован новый пароль: {user_pass}')
 
+
 if __name__ == '__main__':
     main()
